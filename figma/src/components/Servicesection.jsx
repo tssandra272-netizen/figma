@@ -1,11 +1,11 @@
 import { ArrowUpRight } from "lucide-react";
 
-import card1 from "../images/card1.png";
-import card2 from "../images/card2.png";
-import card3 from "../images/card3.png";
-import card4 from "../images/card4.png";
-import card5 from "../images/card5.png";
-import card6 from "../images/card6.png";
+import card1 from "../assets/card1.png";
+import card2 from "../assets/card2.png";
+import card3 from "../assets/card3.png";
+import card4 from "../assets/card4.png";
+import card5 from "../assets/card5.png";
+import card6 from "../assets/card6.png";
 
 const services = [
   {
@@ -69,13 +69,10 @@ export default function ServicesSection() {
         <div className="mb-12 flex flex-col items-start gap-6 md:flex-row md:items-center">
 
           <h2 className="w-fit rounded-md bg-[#B9FF66] px-2 py-1 text-3xl font-semibold text-black">
-            Services
+            
           </h2>
 
-          <p className="max-w-[580px] text-sm leading-6 text-black">
-            At our digital marketing agency, we offer a range of services
-            to help businesses grow and succeed online. These services include:
-          </p>
+          
 
         </div>
 
